@@ -1340,7 +1340,14 @@ h3 {
 /* Navigazione compatta solo su mobile */
 .mobile-nav { display: none; }
 @media (max-width: 760px) {
-  .header-row { position: relative; min-height: 82px; }
+  .header-row {
+    position: relative;
+    min-height: 76px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: .5rem 0;
+  }
   .brand-logo { height: 62px; }
   .site-nav { display: none; }
   .mobile-nav { display: block; }
